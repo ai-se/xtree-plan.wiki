@@ -6,9 +6,7 @@ Defect Prediction and Transfer Learning
 ### 2015: Summer I
 |Date| Page|
 |----|-----|
-|June 9th|[Summer Session I](https://raw.githubusercontent.com/ai-se/Transfer-Learning/master/Modeller/Report/document.pdf)
-
-
+|June 9th|<a href="https://raw.githubusercontent.com/ai-se/Transfer-Learning/master/Modeller/Report/document.pdf" target="_blank">Summer I</a>
 ### 2015: Spring
 |Date| Page|
 |----|-----|
