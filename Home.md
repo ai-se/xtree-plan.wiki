@@ -3,8 +3,13 @@
 Defect Prediction and Transfer Learning
 ### Navigation:
 
+### 2015: Summer I
+|Date| Page|
+|----|-----|
+|June 9th|[Summer Session I](https://github.com/ai-se/Transfer-Learning/blob/master/Reports/Report-3-5-2015.md)
 
-### 2015
+
+### 2015: Spring
 |Date| Page|
 |----|-----|
 |March 5th|[The Week of Feb 26th](https://github.com/ai-se/Transfer-Learning/blob/master/Reports/Report-3-5-2015.md)
@@ -14,7 +19,7 @@ Defect Prediction and Transfer Learning
 |Jan 29th|[The Week of Jan 22th](https://github.com/rahlk/Research/wiki/SMOTE)
 |Jan 15th|[The Week of Jan 8th](https://github.com/rahlk/Research/wiki/The-Week-of-Jan-8th)
 
-### 2014
+### 2014: Fall
 
 |Date| Page|
 |----|-----|
