@@ -6,7 +6,7 @@ Defect Prediction and Transfer Learning
 ### 2015: Summer I
 |Date| Page|
 |----|-----|
-|June 15th|<a href="https://github.com/ai-se/Transfer-Learning/wiki/Summer-I" target="_blank">The Week of June 9th</a>
+|June 15th|<a href="https://github.com/ai-se/Transfer-Learning/wiki/The-Week-of-June-9th" target="_blank">The Week of June 9th</a>
 |June 9th|<a href="https://github.com/ai-se/Transfer-Learning/wiki/Summer-I" target="_blank">Summer I</a>
 ### 2015: Spring
 |Date| Page|
