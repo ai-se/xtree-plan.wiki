@@ -11,6 +11,7 @@ Defect Prediction and Transfer Learning
 ### 2015: Spring
 |Date| Page|
 |----|-----|
+|Rest of the semester|[HOW](https://www.sharelatex.com/project/551dbe9eb58d98d05e7627f5/output/output.pdf?cache_bust=1434141554055&compileGroup=priority&build=14de97f7300)
 |March 5th|[The Week of Feb 26th](https://github.com/ai-se/Transfer-Learning/blob/master/Reports/Report-3-5-2015.md)
 |Feb 26th|[The Week of Feb 19th](https://github.com/ai-se/Transfer-Learning/blob/master/Reports/Report-2-26-15.md)
 |Feb 19th|[The Week of Feb 12th](https://github.com/ai-se/Defect-Prediction/blob/master/Reports/Report-2-19-15.md)
