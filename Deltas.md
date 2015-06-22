@@ -12,7 +12,7 @@
 | ce | 0 | 133 |
 | npm | 0 | 218 |
 | lcom3 | 0 | 2 |
-| loc | 0 | 23655.0293478 |
+| loc | 0 | 23655.02 |
 | dam | 0 | 1 |
 | moa | 0 | 34 |
 | mfa | 0 | 1 |
@@ -21,7 +21,7 @@
 | cbm | 0 | 25 |
 | amc | 0 | 2052 |
 | max_cc | 0 | 236 |
-| avg_cc | 0 | 28.6667 |
+| avg_cc | 0 | 28.67 |
 
 ## Error Bar Plots
 ![](https://github.com/ai-se/GNU-Plots/blob/master/rkrsn/errorbar/ant.png) ![](https://github.com/ai-se/GNU-Plots/blob/master/rkrsn/errorbar/ivy.png)
