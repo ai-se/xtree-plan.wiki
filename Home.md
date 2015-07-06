@@ -3,7 +3,7 @@
 Defect Prediction and Transfer Learning
 ### Navigation:
 
-### 2015: Summer I
+### 2015: Summer
 |Date| Page|
 |----|-----|
 |July 06th|<a href="https://github.com/ai-se/Transfer-Learning/milestones/Summer%20Milestone%20-%20I" target="_blank">Plan for rewriting the ASE paper...</a>
