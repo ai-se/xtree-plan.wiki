@@ -6,7 +6,7 @@ Defect Prediction and Transfer Learning
 ### 2015: Summer I
 |Date| Page|
 |----|-----|
-|June 29th|<a href="https://github.com/ai-se/Transfer-Learning/wiki/Week-of-June-22th" target="_blank">Plan for rewriting the ASE paper...</a>
+|June 29th|<a href="https://github.com/ai-se/Transfer-Learning/milestones/Summer%20Milestone%20-%20I" target="_blank">Plan for rewriting the ASE paper...</a>
 |June 29th|<a href="https://github.com/ai-se/Transfer-Learning/wiki/Week-of-June-22th" target="_blank">The Week of June 22nd</a>
 |June 22th|<a href="https://github.com/ai-se/Transfer-Learning/wiki/Deltas" target="_blank">The Week of June 15th</a>
 |June 15th|<a href="https://github.com/ai-se/Transfer-Learning/wiki/The-Week-of-June-9th" target="_blank">The Week of June 9th</a>
