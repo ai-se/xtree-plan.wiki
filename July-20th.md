@@ -167,6 +167,9 @@ rank ,         name ,    med   ,  iqr
 ```
 
 ### [Issue #39: CROSSTREES on Config Data](https://github.com/ai-se/Transfer-Learning/issues/39)
+#### **Remarks:**
+  + I believe the poor performance is due to the Regression. 
+  + I'd like to discretize using FI discretizer and use classifier instead. Not sure if this is viable..
 ```
 rank ,         name ,    med   ,  iqr 
 ----------------------------------------------------
