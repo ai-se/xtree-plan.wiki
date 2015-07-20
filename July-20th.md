@@ -55,7 +55,7 @@
 | 6    | 0.00 | 1.00 |
 
 ### [Issue #38: CROSSTREES for models](https://github.com/ai-se/Transfer-Learning/issues/38)
-### *Comments:*
+### *Remarks:*
  + Ran CROSSTREES on XOMO and POM3. Individually for each objective, and then for all the objectives considered at once.
  + Used the continuous domination formula `sum(exp(objs))`
  + Individual is better than All-Objectives.
