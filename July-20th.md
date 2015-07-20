@@ -54,6 +54,84 @@
 | 5    | 0.00 | 1.00 |
 | 6    | 0.00 | 1.00 |
 
+### [Issue #32: BASELINE Studies](https://github.com/ai-se/Transfer-Learning/issues/32)
+### *Remarks:*
+ + Ran CROSSTREES with 3 baseline studies:
+    + Apply the ∆ in the mean/centroid as a baseline -> (Clusters-Centroid-∆s).
+    + (Clusters-Centroid-∆s)+InfoPrune.
+    + Decision Trees w/o clustering. 
+ + CROSSTREES (with/without WHERE) is generally better than baseline. Especially, given how few changes are suggested.
+ + I don't see the need for Continuous classes, except for Ivy the improvement is minimal. In fact, using that makes Lucene worse.
+
+#### Ant
+**Continuous Classes:**
+```
+rank ,         name ,    med   ,  iqr 
+----------------------------------------------------
+   1 ,                CART ,    0.63  ,  0.16 (*              |              ), 0.63,  0.63,  0.79
+   1 ,        CART + WHERE ,    0.70  ,  0.06 (        *      |              ), 0.70,  0.70,  0.76
+   1 , Baseline (No Prune) ,    0.72  ,  0.16 (   --------*   |              ), 0.65,  0.72,  0.81
+   2 ,    Baseline (Prune) ,    0.86  ,  0.04 (               |        ---*  ), 0.84,  0.86,  0.87
+```
+#### Ivy
+**Continuous Classes:**
+```
+rank ,         name ,    med   ,  iqr 
+----------------------------------------------------
+   1 ,                 CART,    0.43  ,  0.14 (*              |              ), 0.43,  0.43,  0.57
+   1 ,        (CART WHERE) ,    0.43  ,  0.00 (*              |              ), 0.43,  0.43,  0.43
+   2 ,    Baseline (Prune) ,    0.86  ,  0.02 (               |         *    ), 0.85,  0.86,  0.87
+   3 , Baseline (No Prune) ,    0.91  ,  0.03 (               |           -* ), 0.89,  0.91,  0.92
+```
+#### Poi
+**Continuous Classes:**
+```
+rank ,         name ,    med   ,  iqr 
+----------------------------------------------------
+   1 ,        CART + WHERE ,    0.74  ,  0.06 (       -*      |              ), 0.73,  0.74,  0.79
+   1 ,                CART ,    0.78  ,  0.06 (       -------*|              ), 0.73,  0.78,  0.80
+   2 ,    Baseline (Prune) ,    0.86  ,  0.02 (               |         -*   ), 0.85,  0.86,  0.87
+   2 , Baseline (No Prune) ,    0.87  ,  0.02 (               |         ---* ), 0.85,  0.87,  0.88
+```
+#### Jedit
+**Continuous Classes:**
+```
+rank ,         name ,    med   ,  iqr 
+----------------------------------------------------
+   1 , Baseline (No Prune) ,    0.77  ,  0.14 (    --------*  |              ), 0.70,  0.77,  0.84
+   2 ,    Baseline (Prune) ,    0.85  ,  0.04 (               |     --*      ), 0.84,  0.85,  0.88
+   2 ,        CART + WHERE ,    0.87  ,  0.02 (               |        -*    ), 0.86,  0.87,  0.88
+   2 ,                CART ,    0.88  ,  0.02 (               |        ---*  ), 0.86,  0.88,  0.88
+```
+**Boolean Classes:**
+```
+rank ,         name ,    med   ,  iqr
+----------------------------------------------------
+   1 , Baseline (No Prune) ,    0.77  ,  0.14 (   -------*    |              ), 0.70,  0.77,  0.84
+   2 ,    Baseline (Prune) ,    0.85  ,  0.04 (               | --*          ), 0.84,  0.85,  0.88
+   3 ,                CART ,    0.89  ,  0.05 (               |    ---*      ), 0.86,  0.89,  0.91
+   3 ,        CART + WHERE ,    0.91  ,  0.04 (               |        -*    ), 0.90,  0.91,  0.94
+```
+#### Lucene
+**Continuous Classes:**
+```
+rank ,         name ,    med   ,  iqr 
+----------------------------------------------------
+   1 ,    Baseline (Prune) ,    0.87  ,  0.02 (    ---*       |              ), 0.85,  0.87,  0.87
+   2 , Baseline (No Prune) ,    0.88  ,  0.02 (        --*    |              ), 0.87,  0.88,  0.89
+   2 ,                CART ,    0.89  ,  0.02 (         ---*  |              ), 0.88,  0.89,  0.90
+   3 ,        CART + WHERE ,    0.92  ,  0.02 (               |  -*          ), 0.92,  0.92,  0.94
+```
+**Boolean Classes:**
+```
+rank ,         name ,    med   ,  iqr
+----------------------------------------------------
+   1 ,        CART + WHERE ,    0.73  ,  0.16 (         -----*|              ), 0.67,  0.73,  0.83
+   1 ,                CART ,    0.78  ,  0.13 (           ----|--*           ), 0.70,  0.78,  0.83
+   2 ,    Baseline (Prune) ,    0.87  ,  0.02 (               |         -*   ), 0.85,  0.87,  0.87
+   3 , Baseline (No Prune) ,    0.88  ,  0.02 (               |          -*  ), 0.87,  0.88,  0.89
+```
+
 ### [Issue #38: CROSSTREES for models](https://github.com/ai-se/Transfer-Learning/issues/38)
 ### *Remarks:*
  + Ran CROSSTREES on XOMO and POM3. Individually for each objective, and then for all the objectives considered at once.
