@@ -57,16 +57,19 @@
 ### [Issue #38: CROSSTREES for models](https://github.com/ai-se/Transfer-Learning/issues/38)
 ### *Comments:*
  + Ran CROSSTREES on XOMO and POM3. Individually for each objective, and then for all the objectives considered at once.
- + Use the continuous domination formula `sum(exp(objs))`
+ + Used the continuous domination formula `sum(exp(objs))`
+ + Individual is better than All-Objectives.
+ + Unable to optimize some objectives in XOMO — Months and Risk. Using xtrees makes it worse.
+
 #### XOMO
 ```
 rank ,         name ,    med   ,  iqr 
 ----------------------------------------------------
-   1 ,      Defects ,    0.50  ,  0.05 ( -*            |              ), 0.48,  0.50,  0.53
-   2 ,       Effort ,    0.68  ,  0.02 (          *    |              ), 0.67,  0.68,  0.70
+   1 ,      -Defects ,    0.50  ,  0.05 ( -*            |              ), 0.48,  0.50,  0.53
+   2 ,       -Effort ,    0.68  ,  0.02 (          *    |              ), 0.67,  0.68,  0.70
    3 ,      All Obj ,    0.87  ,  0.00 (               |   *          ), 0.87,  0.87,  0.87
-   4 ,       Months ,    1.02  ,  0.01 (               |         -*   ), 1.01,  1.02,  1.02
-   5 ,         Risk ,    1.10  ,  0.01 (               |             *), 1.10,  1.10,  1.11
+   4 ,       -Months ,    1.02  ,  0.01 (               |         -*   ), 1.01,  1.02,  1.02
+   5 ,         -Risk ,    1.10  ,  0.01 (               |             *), 1.10,  1.10,  1.11
 ```
 
 #### POM3
