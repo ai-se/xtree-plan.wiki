@@ -166,7 +166,7 @@ rank ,         name ,    med   ,  iqr
    2 ,      All Obj ,    0.98  ,  0.01 (               |           *  ), 0.98,  0.98,  0.99
 ```
 
-
+### [Issue #39: CROSSTREES on Config Data](https://github.com/ai-se/Transfer-Learning/issues/39)
 ```
 rank ,         name ,    med   ,  iqr 
 ----------------------------------------------------
