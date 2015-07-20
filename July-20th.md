@@ -1,6 +1,8 @@
 # **This week's summary**
 ### [Issue #31: CROSSTREES for models?](https://github.com/ai-se/Transfer-Learning/issues/38)
-+ Detects non-defective classes accurately, as the number of defects increases, the prediction accuracy, pd and pf becomes worse. 
+#### *Remarks*
++ Detects non-defective classes accurately, as the number of defects increases, the prediction accuracy, pd and pf gets worse. 
++ My Solution: Use raw bugs on;y while building the trees, otherwise use boolean values.
 
 #### ant
 | Bugs | Pd   | Pf   |
