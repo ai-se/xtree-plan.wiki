@@ -131,6 +131,10 @@ rank ,         name ,    med   ,  iqr
    2 ,    Baseline (Prune) ,    0.87  ,  0.02 (               |         -*   ), 0.85,  0.87,  0.87
    3 , Baseline (No Prune) ,    0.88  ,  0.02 (               |          -*  ), 0.87,  0.88,  0.89
 ```
+### Deltas
+![image](https://cloud.githubusercontent.com/assets/1433964/8782736/70207892-2ee5-11e5-8ab3-f21f84520206.png)
+![image](https://cloud.githubusercontent.com/assets/1433964/8782821/e8aa54cc-2ee5-11e5-9555-7bc67166aa64.png)
+![image](https://cloud.githubusercontent.com/assets/1433964/8782899/6fde3fb2-2ee6-11e5-8f06-2f30465b8626.png)
 
 ### [Issue #38: CROSSTREES for models](https://github.com/ai-se/Transfer-Learning/issues/38)
 ### *Remarks:*
