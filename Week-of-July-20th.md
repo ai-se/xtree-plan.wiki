@@ -141,3 +141,5 @@ rank ,         name ,    med   ,  iqr
 # Deltas
 ## Ant
 ![image](https://cloud.githubusercontent.com/assets/1433964/8920497/dfecd6a4-3497-11e5-859c-a2b8ddb530e2.png)
+## Ivy
+![image](https://cloud.githubusercontent.com/assets/1433964/8920640/91e0a1f0-3499-11e5-85d2-389ad0fecf89.png)
