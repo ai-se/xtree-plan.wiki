@@ -143,3 +143,95 @@ rank ,         name ,    med   ,  iqr
 ![image](https://cloud.githubusercontent.com/assets/1433964/8920497/dfecd6a4-3497-11e5-859c-a2b8ddb530e2.png)
 ## Ivy
 ![image](https://cloud.githubusercontent.com/assets/1433964/8920640/91e0a1f0-3499-11e5-85d2-389ad0fecf89.png)
+
+# Prediction Accuracies
+```
+### ant: Tuned
+Pd, Pf
+0.79, 0.69
+
+### ant: Untuned
+Pd, Pf
+0.83, 0.53
+
+### camel: Tuned
+Pd, Pf
+0.72, 0.50
+
+### camel: Untuned
+Pd, Pf
+0.74, 0.46
+
+### ivy: Tuned
+Pd, Pf
+0.69, 0.81
+
+### ivy: Untuned
+Pd, Pf
+0.60, 0.86
+
+### jedit: Tuned
+Pd, Pf
+0.69, 0.64
+
+### jedit: Untuned
+Pd, Pf
+0.73, 0.62
+
+### log4j: Tuned
+Pd, Pf
+0.80, 0.46
+
+### log4j: Untuned
+Pd, Pf
+0.81, 0.42
+
+### lucene: Tuned
+Pd, Pf
+0.75, 0.57
+
+### lucene: Untuned
+Pd, Pf
+0.73, 0.49
+
+### poi: Tuned
+Pd, Pf
+0.81, 0.61
+
+### poi: Untuned
+Pd, Pf
+0.78, 0.48
+
+### synapse: Tuned
+Pd, Pf
+0.72, 0.62
+
+### synapse: Untuned
+Pd, Pf
+0.63, 0.61
+
+### velocity: Tuned
+Pd, Pf
+0.34, 0.86
+
+### velocity: Untuned
+Pd, Pf
+0.31, 0.79
+
+### xalan: Tuned
+Pd, Pf
+0.91, 0.46
+
+### xalan: Untuned
+Pd, Pf
+0.92, 0.43
+
+### xerces: Tuned
+Pd, Pf
+0.72, 0.22
+
+### xerces: Untuned
+Pd, Pf
+0.63, 0.20
+
+```
