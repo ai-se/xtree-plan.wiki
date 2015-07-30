@@ -72,12 +72,12 @@ ________________________________________________________________________________
 #### Summary 
 |Data set|Baseline|Base+FSS|HOW|CART|XTREES|
 |--------|-------|------|---------|--------|--------|
+|**SQL***|||![](http://tinyurl.com/npt6ulr)|||
+|**x264**||||![](http://tinyurl.com/npt6ulr)||
 |**Apache**||||![](http://tinyurl.com/npt6ulr)|![](http://tinyurl.com/npt6ulr)|
 |**BDBC**||||![](http://tinyurl.com/npt6ulr)|![](http://tinyurl.com/npt6ulr)|
-|**BDBJ**|||![](http://tinyurl.com/npt6ulr)|![](http://tinyurl.com/npt6ulr)|![](http://tinyurl.com/npt6ulr)|
 |**LLVM**||||![](http://tinyurl.com/npt6ulr)|![](http://tinyurl.com/npt6ulr)|
-|**x264**||||![](http://tinyurl.com/npt6ulr)||
-|**SQL***|||![](http://tinyurl.com/npt6ulr)|||
+|**BDBJ**|||![](http://tinyurl.com/npt6ulr)|![](http://tinyurl.com/npt6ulr)|![](http://tinyurl.com/npt6ulr)|
 ** Negligible Improvement in SQL 
 
 #### Quartile Charts
