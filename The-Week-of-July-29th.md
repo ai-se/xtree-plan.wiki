@@ -4,5 +4,7 @@
 + **All algorithms on Models for ground truth**: [Issue #31](https://github.com/ai-se/Transfer-Learning/issues/31)
 + Fixed Quirk from [Issue #41](https://github.com/ai-se/Transfer-Learning/issues/41). New Results [here](https://github.com/ai-se/Transfer-Learning/wiki/Week-of-July-20th)
 
-Todo:
+_____
+
+####Todo:
 + Start writing.
